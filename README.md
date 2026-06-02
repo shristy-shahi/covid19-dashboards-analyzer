@@ -6,7 +6,7 @@ A powerful **Streamlit-based web application** designed to analyze SARS-CoV-2 ge
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
 
- 🛠️ ***Website link*** - https://vaibhavtripathi.streamlit.app
+ 🛠️ ***Website link*** - https://shristy-shahi-covid19.streamlit.app/
 
  🛠️  ***Dataset link***- https://drive.google.com/file/d/1c-VhRJX08N6JTzRKlkCNN6LVkWRqdp0r/view?usp=drive_link
 
@@ -133,7 +133,5 @@ This project is licensed under the MIT License.
 📧 **Contact**
 For questions or suggestions:
 
-***GitHub***: Vaibhav-0111
-
-***Email***: vaibhavtripathi724@gamil.com
+***Email***: shristyshahi3032005@gmail.com
       
